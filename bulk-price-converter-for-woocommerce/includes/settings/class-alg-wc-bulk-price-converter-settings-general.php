@@ -2,7 +2,7 @@
 /**
  * Bulk Price Converter - General Section Settings
  *
- * @version 1.5.0
+ * @version 3.0.0
  * @since   1.0.0
  *
  * @author  WPFactory
@@ -29,35 +29,37 @@ class Alg_WC_Bulk_Price_Converter_Settings_General extends Alg_WC_Bulk_Price_Con
 	/**
 	 * get_settings.
 	 *
-	 * @version 1.5.0
+	 * @version 3.0.0
 	 * @since   1.0.0
 	 */
 	function get_settings() {
+		$lock     = ( '' !== apply_filters( 'alg_wc_bpc_settings', 'disabled' ) ? array( 'disabled' => 'disabled' ) : array() );
 		$settings = array(
 			array(
-				'title'     => __( 'Bulk Price Editor Options', 'bulk-price-converter-for-woocommerce' ),
+				'title'     => __( 'Settings', 'bulk-price-converter-for-woocommerce' ),
+				'desc'      => __( 'Most shops never need to change these.', 'bulk-price-converter-for-woocommerce' ),
 				'type'      => 'title',
 				'id'        => 'alg_wc_bulk_price_converter_options',
 			),
 			array(
-				'title'     => __( 'Tool', 'bulk-price-converter-for-woocommerce' ),
-				'id'        => 'alg_wc_bulk_price_converter_tool',
-				'type'      => 'bulk_price_converter_custom_link',
-				'link'      => '<a class="button-primary"' .
-					' style="background: green; border-color: green; box-shadow: 0 1px 0 green; "' .
-					' href="' . admin_url( 'admin.php?page=alg-wc-bulk-price-converter-tool' ) . '">' . __( 'Bulk Price Editor tool', 'bulk-price-converter-for-woocommerce' ) . '</a>',
+				'title'     => __( 'Changes to keep', 'bulk-price-converter-for-woocommerce' ),
+				'desc'      => __( 'How many price changes stay in the history. Each of them can be undone.', 'bulk-price-converter-for-woocommerce' ),
+				'id'        => 'alg_wc_bpc_runs_limit',
+				'default'   => 20,
+				'type'      => 'number',
+				'custom_attributes' => array( 'min' => 1, 'max' => 200 ) + $lock,
 			),
 			array(
-				'title'     => __( 'Number of decimals', 'bulk-price-converter-for-woocommerce' ),
-				'desc_tip'  => __( 'Number of decimals (i.e. step) in tool\'s "number" type fields.', 'bulk-price-converter-for-woocommerce' ),
+				'title'     => __( 'Decimals in the number fields', 'bulk-price-converter-for-woocommerce' ),
+				'desc'      => __( 'For example 6 lets you type 1.123456. New prices are always rounded to the decimals of your shop.', 'bulk-price-converter-for-woocommerce' ),
 				'id'        => 'alg_wc_bulk_price_converter_step',
 				'default'   => 6,
 				'type'      => 'number',
-				'custom_attributes' => array( 'min' => 0 ),
+				'custom_attributes' => array( 'min' => 0, 'max' => 10 ),
 			),
 			array(
-				'title'     => __( 'Block size', 'bulk-price-converter-for-woocommerce' ),
-				'desc_tip'  => __( 'Number of products processed in a single products query.', 'bulk-price-converter-for-woocommerce' ),
+				'title'     => __( 'Products per step', 'bulk-price-converter-for-woocommerce' ),
+				'desc'      => __( 'Prices are reviewed in small steps of 100 products or fewer. Enter a smaller number, for example 20, if your server stops during a review.', 'bulk-price-converter-for-woocommerce' ),
 				'id'        => 'alg_wc_bulk_price_converter_block_size',
 				'default'   => 1024,
 				'type'      => 'number',
@@ -65,7 +67,7 @@ class Alg_WC_Bulk_Price_Converter_Settings_General extends Alg_WC_Bulk_Price_Con
 			),
 			array(
 				'title'     => __( 'Time limit', 'bulk-price-converter-for-woocommerce' ),
-				'desc_tip'  => __( 'The maximum execution time for a a single products query, in seconds. If set to zero, no time limit is imposed. If set to -1, default server time limit is used.', 'bulk-price-converter-for-woocommerce' ),
+				'desc'      => __( 'Seconds each step may take. -1 uses the limit of your server, 0 means no limit.', 'bulk-price-converter-for-woocommerce' ),
 				'id'        => 'alg_wc_bulk_price_converter_time_limit',
 				'default'   => -1,
 				'type'      => 'number',

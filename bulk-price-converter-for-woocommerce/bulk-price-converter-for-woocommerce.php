@@ -3,13 +3,14 @@
 Plugin Name: Price Update: Bulk Pricing Editor for WooCommerce
 Plugin URI: https://wpfactory.com/item/bulk-price-converter-for-woocommerce-plugin/
 Description: Save your time with all-in-one bulk price converter for all your WooCommerce store products, change your prices, add a fixed amount or multiply prices for all your products with a couple of clicks.
-Version: 2.1.0
+Version: 3.0.0
 Author: WPFactory
 Author URI: https://wpfactory.com
-Requires at least: 4.4
+Requires at least: 5.3
+Requires PHP: 7.4
 Text Domain: bulk-price-converter-for-woocommerce
 Domain Path: /langs
-WC tested up to: 11.3
+WC tested up to: 11.4
 Requires Plugins: woocommerce
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +34,7 @@ final class Alg_WC_Bulk_Price_Converter {
 	 * @var   string
 	 * @since 1.2.0
 	 */
-	public $version = '2.1.0';
+	public $version = '3.0.0';
 
 	/**
 	 * @var Alg_WC_Bulk_Price_Converter The single instance of the class
@@ -55,6 +56,30 @@ final class Alg_WC_Bulk_Price_Converter {
 	 * @since   2.1.0
 	 */
 	public $undo;
+
+	/**
+	 * runs.
+	 *
+	 * @version 3.0.0
+	 * @since   3.0.0
+	 */
+	public $runs;
+
+	/**
+	 * header.
+	 *
+	 * @version 3.0.0
+	 * @since   3.0.0
+	 */
+	public $header;
+
+	/**
+	 * tool.
+	 *
+	 * @version 3.0.0
+	 * @since   3.0.0
+	 */
+	public $tool;
 
 	/**
 	 * Main Alg_WC_Bulk_Price_Converter Instance.
@@ -152,15 +177,21 @@ final class Alg_WC_Bulk_Price_Converter {
 	/**
 	 * Include required core files used in admin and on the frontend.
 	 *
-	 * @version 2.1.0
+	 * @version 3.0.0
 	 */
 	function includes() {
 		// Core
 		$this->core = require_once( 'includes/class-alg-wc-bulk-price-converter-core.php' );
+		// Runs
+		$this->runs = require_once( 'includes/class-alg-wc-bulk-price-converter-runs.php' );
 		// Undo
 		$this->undo = require_once( 'includes/class-alg-wc-bulk-price-converter-undo.php' );
+		// Header
+		$this->header = require_once( 'includes/class-alg-wc-bulk-price-converter-header.php' );
 		// Tool
-		require_once( 'includes/class-alg-wc-bulk-price-converter-tool.php' );
+		$this->tool = require_once( 'includes/class-alg-wc-bulk-price-converter-tool.php' );
+		// AJAX
+		require_once( 'includes/class-alg-wc-bulk-price-converter-ajax.php' );
 	}
 
 	/**
@@ -237,13 +268,17 @@ final class Alg_WC_Bulk_Price_Converter {
 	/**
 	 * Show action links on the plugin screen.
 	 *
-	 * @version 2.0.0
+	 * @version 3.0.0
 	 *
 	 * @param   mixed $links
 	 * @return  array
 	 */
 	function action_links( $links ) {
 		$custom_links = array();
+
+		$custom_links[] = '<a href="' . esc_url( $this->header->get_url( 'tool' ) ) . '">' .
+			__( 'Change prices', 'bulk-price-converter-for-woocommerce' ) .
+		'</a>';
 
 		$custom_links[] = '<a href="' . admin_url( 'admin.php?page=wc-settings&tab=alg_wc_bulk_price_converter' ) . '">' .
 			__( 'Settings', 'bulk-price-converter-for-woocommerce' ) .
@@ -275,10 +310,11 @@ final class Alg_WC_Bulk_Price_Converter {
 	/**
 	 * version_updated.
 	 *
-	 * @version 1.4.3
+	 * @version 3.0.0
 	 * @since   1.4.0
 	 */
 	function version_updated() {
+		$this->runs->import_old_undo();
 		update_option( 'alg_wc_bulk_price_converter_version', $this->version );
 	}
 
@@ -327,10 +363,8 @@ alg_wc_bulk_price_converter();
  */
 add_action( 'before_woocommerce_init', function() {
 	if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
-		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility(
-			'custom_order_tables',
-			dirname(__FILE__),
-			true
-		);
+		foreach ( array( 'custom_order_tables', 'cart_checkout_blocks' ) as $feature ) {
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( $feature, __FILE__, true );
+		}
 	}
 } );

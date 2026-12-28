@@ -1,19 +1,20 @@
 === Price Update: Bulk Pricing Editor for WooCommerce ===
 Contributors: wpcodefactory, anbinder, karzin, omardabbas, kousikmukherjeeli
 Tags: woocommerce, bulk, price, bulk edit, bulk pricing
-Requires at least: 4.4
-Tested up to: 7.1
-Stable tag: 2.1.0
+Requires at least: 5.3
+Requires PHP: 7.4
+Tested up to: 7.2
+Stable tag: 3.0.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Change all your WooCommerce product prices in one click: set a fixed price, add a fixed amount, or multiply prices with ease.
+Change WooCommerce prices in bulk: raise, lower, set one price, or put products on sale. See old and new prices first, and undo with one click.
 
 == Description ==
 
 > “Definitely the best plagin for the need: simple
 Easy to settle
-And more important if you dont need round prices, its free” – ⭐⭐⭐⭐⭐  [pey0ne](https://wordpress.org/support/topic/definitely-the-best-plagin-for-the-need/)
+And more important if you dont need round prices, its free” - ⭐⭐⭐⭐⭐  [pey0ne](https://wordpress.org/support/topic/definitely-the-best-plagin-for-the-need/)
 
 Editing the price of one item? That’s a simple task.
 Editing the price of thousands of items? You either will spend days doing it manually and you’ll never finish, hire someone to do it and he probably will make mistakes, or install our Bulk Price Editor for WooCommerce Plugin.
@@ -35,42 +36,50 @@ The efficiency and convenience of using our plugin will make you wish you had kn
 
 ## 🚀 Main Features: FREE Version##
 
-Bulk Price Editor is a really simple feature to use yet it's extremely powerful. Basically what this function helps you to do is to change the prices of "all" of your products or "some" of your products based on the criteria that you specify and with the amount that you specify. Here are the main features:
+Three steps on one page: choose what to change, choose which products, then review the old and new prices. Nothing changes until you confirm.
 
-### 🚀 **Change all prices to a fixed amount in bulk** ###
-Set all product prices into a specific price that you determine. This is extremely helpful when you're selling closely priced products and want to apply a sitewide offer, so you can sell all products on your site for $10 for example (similar to Udemy offers).
-### 🚀 **Bulk edit prices by multiplying prices with any value** ###
-Even though the feature name is 'multiply' you can use it to reduce product prices by multiplying by fractions, so if you want to run a sitewide discount by %30 for example you can multiply by 0.7 so the prices change to 70% of what it has originally been that way a %30 percent discount has been applied.
-### 🚀 **Increase product prices by a fixed amount** ###
-If your profit margins drop due to changes in wholesale prices, or anywhere in the supply chain, you can compensate these changes by adding a fixed amount to your prices so your profit margins is not negatively impacted.
-### 🚀 **Bulk edit sale or regular prices (or both)** ###
-Choose to which type of prices would like to apply these changes: regular price, sales price, or both.
-### 🚀 **Select to bulk edit prices by category** ###
-Choose to which category of items do you want to apply these changes, to your whole store or to a specific product category that you specifically want to apply these changes.
+### 🚀 **Raise or lower prices by % or by an amount** ###
+For example 10% more for the new season, or 5 less for a promotion.
+### 🚀 **Set one price for many products** ###
+Give all products, or only the ones you choose, the same price.
+### 🚀 **Put products on sale, and take them off again** ###
+Take a percentage or an amount off the regular price of many products at once. "Remove sales" brings the regular prices back.
+### 🚀 **See old and new prices first** ###
+The review lists every product and variation with its old and new price, and warns you about prices that become zero, drop by more than half, or were changed a moment ago.
+### 🚀 **Undo** ###
+One click puts back all prices from before your last change.
+### 🚀 **Choose the products** ###
+By category (several at once, or leave some out), by name, by price, by stock, on sale or not, published or not. Simple products, variations and external products are included.
+### 🚀 **Regular prices, sale prices, or both** ###
+You decide which prices change. You can also multiply prices, and combine several steps under "Advanced".
+### 🚀 **Made for big shops** ###
+Prices change in small steps with a progress bar. You can stop and continue, and no price is changed twice.
 
 ### Reviews ###
 
-> “Very helpful plug: shop for leading this plug-in is a simple combine – very very helpful.” – ⭐⭐⭐⭐⭐ [mtd13](https://wordpress.org/support/topic/very-helpful-plug/)
-> “perfect: excellent plugin worked for me a lot. I got all the prices done with one click.” – ⭐⭐⭐⭐⭐ [uguryagiz51](https://wordpress.org/support/topic/perfect-9955/)
+> “Very helpful plug: shop for leading this plug-in is a simple combine - very very helpful.” - ⭐⭐⭐⭐⭐ [mtd13](https://wordpress.org/support/topic/very-helpful-plug/)
+> “perfect: excellent plugin worked for me a lot. I got all the prices done with one click.” - ⭐⭐⭐⭐⭐ [uguryagiz51](https://wordpress.org/support/topic/perfect-9955/)
 
 ## 🏆 Pro Version ##
 
-Our Pro features further expands the capabilities of our plugin so you can have full control on the prices of the items you sell in your store, in addition to the main features here are the pro ones:
-
-### 🏆 **Change Prices by Dividing by fixed amount** ###
-In case you want to decrease all of your product prices by a fixed amount, for a sitewide sale or a discount for example, you can divide all product prices by the amount you specify.
-### 🏆 **Subtract fixed amount from all products prices** ###
-If you want to apply a coupon for example you will want to subtract the coupon amount from the price of the items, that's when will the subtract all prices by feature might come in handy.
-### 🏆 **Bulk edit products prices by tags** ###
-Specify which tags do you want your changes to be applied to, if you want to apply to all tags you can leave it at 'Any'.
-### 🏆 **Filtration based on attributes** ###
-based on the attributes of your website you can control which labels and products will the prices be applied to allowing for full customization and maximum control over your site's pricing strategy.
-### 🏆 **Rounding function** ###
-Choose how do you want to round your prices to the upper limit (Ceil), to the lower limit (Floor) or you don't want any rounding.
-### 🏆 **Rounding coefficient** ###
-Choose the decimal accuracy of the rounding, do you want to round to one digit after the decimal point or two digits or more than that, it's all in your control.
-### 🏆 **Apply Charm Pricing** ###
-You can even implement charm pricing on your store using our plugin, by utilizing the psychological that govern the human nature you can increase the sales and revenue of your ecommerce store.
+### 🏆 **Plan price changes** ###
+Change prices at a date and time you choose, and put the old prices back at a set time. Good for weekend sales and holidays.
+### 🏆 **Undo any earlier change** ###
+The history keeps your last 20 changes (you can set another number), and each one can be undone.
+### 🏆 **Start and end dates for sales** ###
+Put many products on sale from one day to another.
+### 🏆 **Round prices and use endings like .99** ###
+Round to the nearest 0.05, 1 or 10, always up or always down, or end prices in .99, .95 or .90.
+### 🏆 **Never go below a price or your cost** ###
+Set a lowest price, or use the product cost saved in WooCommerce plus a percentage.
+### 🏆 **More ways to choose products** ###
+By tag, by attribute (for example size or color) and by tax class.
+### 🏆 **Save changes you make often** ###
+Fill in the form with one click the next time.
+### 🏆 **Download old and new prices** ###
+Get a CSV file of a review or of any change in the history.
+### 🏆 **Divide and subtract** ###
+Two more steps under "Advanced".
 
 ## 💯 Why WPFactory?##
 
@@ -105,19 +114,21 @@ Dive in and discover more tools to empower your WooCommerce Store!
 * [**Dynamic Pricing & Bulk Quantity Discounts**](https://wpfactory.com/item/product-price-by-quantity-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "**Dynamic Pricing & Bulk Quantity Discounts**"): Create and manage advanced dynamic pricing and bulk discount rules for WooCommerce, encouraging bulk purchases and driving your sales to new heights (**[Try our Free version](https://wordpress.org/plugins/wholesale-pricing-woocommerce/ "Try our Free version")**)
 
 
-> “harika süper mükemmel 3-5 saniyede tüm fiyatları değiştirdim. teşekkürler” – ⭐⭐⭐⭐⭐ [uguryagiz51](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
+> “harika süper mükemmel 3-5 saniyede tüm fiyatları değiştirdim. teşekkürler” - ⭐⭐⭐⭐⭐ [uguryagiz51](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
 
 > “A very good plugin that you will use for woo commerce. It helps you to change the price for all products once.
-Also the support are a very professional persons. Like it!” – ⭐⭐⭐⭐⭐ [Charbel](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
+Also the support are a very professional persons. Like it!” - ⭐⭐⭐⭐⭐ [Charbel](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
 
-> “Great support with a detailed customization request. Thank you for the great service!” – ⭐⭐⭐⭐⭐ [CWW](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
+> “Great support with a detailed customization request. Thank you for the great service!” - ⭐⭐⭐⭐⭐ [CWW](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme)
 
-> “Very simple, effective plugin!: This plugin is so easy to use. It does exactly what it claims to do. A must-have if using WooCommerce.” – ⭐⭐⭐⭐⭐ [cjackson111](https://wordpress.org/support/topic/very-simple-effective-plugin/)"
+> “Very simple, effective plugin!: This plugin is so easy to use. It does exactly what it claims to do. A must-have if using WooCommerce.” - ⭐⭐⭐⭐⭐ [cjackson111](https://wordpress.org/support/topic/very-simple-effective-plugin/)"
 
 == Screenshots ==
 
-1. Main Page with General Settings
-2. Bulk Price Converter Tool
+1. Change prices: what to change and which products
+2. Review: old and new prices before anything changes
+3. History: the last change, with undo
+4. Settings
 
 = Feedback =
 
@@ -129,9 +140,38 @@ Also the support are a very professional persons. Like it!” – ⭐⭐⭐⭐�
 You can either download the plugin from WordPress.org plugins and then upload it (as .zip file) to the `/wp-content/plugins/` directory.
 Or search for it in the plugins directory from inside your WordPress website (Plugins >> Add New) and then install it.
 Then activate the plugin through the "Plugins" menu in WordPress.
-Finally, you can start using the plugin at "WPFactory > Bulk Price Converter".
+Finally, change your prices at "WooCommerce > Bulk Price Editor". The settings are at "WPFactory > Bulk Price Editor".
 
 == Changelog ==
+
+= 3.0.0 - 28/12/2026 =
+* Fix - Shop - Sorting and filtering by price now use the new prices right after a change.
+* Fix - Sale prices - A new sale price on a product that was not on sale is now charged. Before, customers saw the sale price and paid the regular price.
+* Fix - Sale prices - Products with a sale price but without a regular price no longer lose their prices.
+* Fix - One price for all products no longer adds a sale price to products that are not on sale.
+* Fix - Prices that are not numbers no longer stop the change halfway. They are listed and left as they are.
+* Fix - Empty and zero values in the form no longer cause errors.
+* Fix - Categories with letters of other alphabets can now be used.
+* Fix - Undo now also works for products with a custom status.
+* Fix - Pro - "Pretty prices" no longer turn small prices into zero, and follow the number of decimals of the shop.
+* Fix - Pro - Attribute filter now includes variations for "Any" value and attributes that are not used for variations.
+* Feature - The page now has three steps: what to change, which products, review and apply. Nothing changes without a review.
+* Feature - Prices change in small steps with a progress bar. A change can be stopped and continued.
+* Feature - "Put on sale" and "Remove sales" added; prices can be lowered by % or by an amount.
+* Feature - Filters: several categories, leave out categories or products, products and variations by name, price, stock, sale, status.
+* Feature - The review warns about prices that become zero, drop by more than half, or were changed a moment ago.
+* Feature - "History" tab with the last change, its old and new prices, and undo.
+* Feature - Pro - History of the last 20 changes (can be set), each with undo.
+* Feature - Pro - Planned changes: change prices at a set time, and put them back at a set time.
+* Feature - Pro - Start and end dates for sales.
+* Feature - Pro - Price endings (.99, .95, .90) and a lowest price (amount, or product cost plus %).
+* Feature - Pro - Tax class filter; several tags and attribute values at once.
+* Feature - Pro - Saved changes, and CSV download of old and new prices.
+* Dev - Admin settings restyled. All settings keep their names and values.
+* Dev - Cart and Checkout blocks compatibility declared.
+* Dev - WPFactory Key Manager - Library updated (to v1.1.3).
+* WC tested up to: 11.4.
+* Requires at least: 5.3. Requires PHP: 7.4. Tested up to: 7.2.
 
 = 2.1.0 - 25/11/2026 =
 * Feature - Tool - "Undo last change" button: puts back the regular and sale prices from before the last price change, for simple products and variations. The tool keeps the last change only.

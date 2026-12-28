@@ -2,21 +2,22 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Price Update: Bulk Pricing Editor for WooCommerce 2.1.0\n"
+"Project-Id-Version: Price Update: Bulk Pricing Editor for WooCommerce 3.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bulk-price-converter-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T09:34:13+00:00\n"
+"POT-Creation-Date: 2026-12-28T09:56:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: bulk-price-converter-for-woocommerce\n"
 
 #. Plugin Name of the plugin
 #: bulk-price-converter-for-woocommerce.php
-#: bulk-price-converter-for-woocommerce.php:228
+#: bulk-price-converter-for-woocommerce.php:259
+#: includes/class-alg-wc-bulk-price-converter-header.php:170
 msgid "Price Update: Bulk Pricing Editor for WooCommerce"
 msgstr ""
 
@@ -40,33 +41,286 @@ msgstr ""
 msgid "https://wpfactory.com"
 msgstr ""
 
-#: bulk-price-converter-for-woocommerce.php:227
-#: includes/class-alg-wc-bulk-price-converter-tool.php:252
-#: includes/class-alg-wc-bulk-price-converter-tool.php:253
-#: includes/class-alg-wc-bulk-price-converter-tool.php:284
+#: bulk-price-converter-for-woocommerce.php:258
+#: includes/class-alg-wc-bulk-price-converter-header.php:181
+#: includes/class-alg-wc-bulk-price-converter-tool.php:79
+#: includes/class-alg-wc-bulk-price-converter-tool.php:80
+#: includes/class-alg-wc-bulk-price-converter-tool.php:787
 #: includes/settings/class-wc-settings-bulk-price-converter.php:25
 msgid "Bulk Price Editor"
 msgstr ""
 
-#: bulk-price-converter-for-woocommerce.php:249
+#: bulk-price-converter-for-woocommerce.php:280
+#: includes/class-alg-wc-bulk-price-converter-header.php:160
+msgid "Change prices"
+msgstr ""
+
+#: bulk-price-converter-for-woocommerce.php:284
+#: includes/class-alg-wc-bulk-price-converter-header.php:162
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:39
 msgid "Settings"
 msgstr ""
 
-#: bulk-price-converter-for-woocommerce.php:253
+#: bulk-price-converter-for-woocommerce.php:288
 msgid "Review Us"
 msgstr ""
 
-#: bulk-price-converter-for-woocommerce.php:258
+#: bulk-price-converter-for-woocommerce.php:293
 msgid "Go Pro"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:76
-#: includes/class-alg-wc-bulk-price-converter-tool.php:109
-msgid "Wrong user role or nonce did not verify."
+#: includes/class-alg-wc-bulk-price-converter-ajax.php:44
+msgid "This page was open for too long. Please reload it and try again."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-ajax.php:47
+msgid "Only shop managers can change prices."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-ajax.php:78
+#: includes/class-alg-wc-bulk-price-converter-runs.php:286
+msgid "There is no price change to undo."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-ajax.php:86
+#: includes/class-alg-wc-bulk-price-converter-runs.php:267
+#: includes/class-alg-wc-bulk-price-converter-runs.php:369
+msgid "This review is no longer available. Please review the prices again."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-ajax.php:96
+msgid "Something went wrong. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:120
+msgid "Pro"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:133
+msgid "Undo any earlier change, not only the last one"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:134
+msgid "Change prices later, and put them back at a set time"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:135
+msgid "Start and end dates for sales"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:136
+msgid "Round prices, end them in .99, and never go below a price or your cost"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:137
+msgid "Choose products by tag, attribute and tax class"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:138
+msgid "Save changes you make often, and download old and new prices as CSV"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:141
+msgid "Do more with Pro"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:143
+msgid "Get the Pro version"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:161
+#: includes/class-alg-wc-bulk-price-converter-tool.php:793
+msgid "History"
+msgstr ""
+
+#. translators: %s: version number.
+#: includes/class-alg-wc-bulk-price-converter-header.php:173
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:177
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-header.php:178
+msgid "Support"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-runs.php:336
+msgid "Another price change is being worked on right now. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:62
+msgid "Put back the prices from before this change? Prices you edited by hand on these products since then are replaced too."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:63
+msgid "Put back the prices from before this change? Later changes to these products are replaced too, also changes by hand."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:64
+msgid "Prices are still being changed."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:65
+msgid "Stopping..."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:66
+msgid "The connection was lost. Nothing is broken: press Continue to go on where it stopped."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:67
+msgid "Stopped. Press Continue to go on where it stopped."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:229
+msgid "Step 1: enter how much to take off the regular price."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:232
+msgid "Step 1: a sale of 100% or more would make the products free. Enter a number below 100."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:236
+msgid "Step 1: \"Multiply by\" must be more than zero."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:242
+msgid "Step 1: enter the new price, or how much to change."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:246
+msgid "Step 2: the lowest price is higher than the highest price."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:284
+msgid "regular and sale prices"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:285
+msgid "sale prices only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:286
+msgid "regular prices only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:289
+msgid "Remove sale prices"
+msgstr ""
+
+#. translators: %s: percentage or amount.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:293
+#, php-format
+msgid "Put on sale: %s off the regular price"
+msgstr ""
+
+#. translators: %s: price.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:299
+#, php-format
+msgid "Set to %s"
+msgstr ""
+
+#. translators: %s: percentage or amount.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:303
+#: includes/class-alg-wc-bulk-price-converter-tool.php:311
+#, php-format
+msgid "Raise by %s"
+msgstr ""
+
+#. translators: %s: percentage or amount.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:303
+#: includes/class-alg-wc-bulk-price-converter-tool.php:311
+#, php-format
+msgid "Lower by %s"
+msgstr ""
+
+#. translators: %s: number.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:307
+#, php-format
+msgid "Multiply by %s"
+msgstr ""
+
+#. translators: %s: category names.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:333
+#, php-format
+msgid "in %s"
+msgstr ""
+
+#. translators: %s: category names.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:337
+#, php-format
+msgid "not in %s"
 msgstr ""
 
 #. translators: %s: number of products.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:132
+#: includes/class-alg-wc-bulk-price-converter-tool.php:342
+#, php-format
+msgid "%s picked product"
+msgid_plural "%s picked products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of products.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:347
+#, php-format
+msgid "%s product left out"
+msgid_plural "%s products left out"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: price.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:351
+#, php-format
+msgid "priced from %s"
+msgstr ""
+
+#. translators: %s: price.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:355
+#, php-format
+msgid "priced up to %s"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:362
+msgid "on sale now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:362
+msgid "not on sale now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:365
+msgid "published only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:380
+msgid "None"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:393
+msgid "No products match. Change the filters above."
+msgstr ""
+
+#. translators: %s: number of products.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:398
+#, php-format
+msgid "Up to %s product matches. The review in step 3 looks at the other filters."
+msgid_plural "Up to %s products match. The review in step 3 looks at the other filters."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of products.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:403
+#, php-format
+msgid "%s product matches."
+msgid_plural "%s products match."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of products.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:421
 #, php-format
 msgid "%s product"
 msgid_plural "%s products"
@@ -74,292 +328,673 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: 1: number of products, e.g. "3 products". 2: number of variations, e.g. "12 variations".
-#: includes/class-alg-wc-bulk-price-converter-tool.php:138
+#: includes/class-alg-wc-bulk-price-converter-tool.php:427
 #, php-format
 msgid "%1$s with %2$s"
 msgstr ""
 
 #. translators: %s: number of variations.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:142
+#: includes/class-alg-wc-bulk-price-converter-tool.php:431
 #, php-format
 msgid "%s variation"
 msgid_plural "%s variations"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of products, e.g. "3 products" or "3 products with 12 variations".
-#: includes/class-alg-wc-bulk-price-converter-tool.php:167
+#. translators: 1: number of products checked. 2: number of products in total.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:464
 #, php-format
-msgid "Undo done. Prices are back to what they were before the last change, for %s."
+msgid "Reviewing prices: %1$s of %2$s products"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:172
-msgid "There is no price change to undo."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:179
-#: includes/class-alg-wc-bulk-price-converter-tool.php:194
-msgid "Undo last change"
-msgstr ""
-
-#. translators: 1: number of products, e.g. "3 products with 12 variations". 2: date. 3: time.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:187
+#. translators: 1: number of prices changed. 2: number of prices in total.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:467
 #, php-format
-msgid "Last change: %1$s, on %2$s at %3$s."
+msgid "Changing prices: %1$s of %2$s"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:195
-msgid "Put back the prices from before the last change? Prices you edited by hand on these products since then are replaced too."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:199
-msgid "Nothing to undo yet. After you change prices, you can put the old prices back from here until you change prices again."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:231
-msgid "Prices updated successfully!"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:234
-#: includes/class-alg-wc-bulk-price-converter-tool.php:443
-msgid "No products."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:283
-msgid "Bulk Price Editor settings"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:288
-#: includes/class-alg-wc-bulk-price-converter-tool.php:294
-msgid "General Options"
-msgstr ""
-
-#. translators: %s: link to the Pro version.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:291
+#. translators: 1: number of prices put back. 2: number of prices in total.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:470
 #, php-format
-msgid "You will need %s plugin to use Divide and Subtract options in this section."
+msgid "Putting prices back: %1$s of %2$s"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:297
-msgid "<strong>Direct</strong> price"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:486
+msgid "New price is zero: customers get it for free"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:298
-msgid "Fill this if you want to set all products prices to same value."
+#: includes/class-alg-wc-bulk-price-converter-tool.php:487
+msgid "Price drops by more than half"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:299
-msgid "Ignored if empty."
+#: includes/class-alg-wc-bulk-price-converter-tool.php:488
+msgid "The sale running now ends, and the new one starts later"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:304
-msgid "<strong>Percentage</strong> all product prices by"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:489
+msgid "Sale price is higher than the regular price"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:308
-msgid "<strong>Multiply</strong> all product prices by"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:490
+msgid "Also changed by your last price change"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:313
-msgid "<strong>Divide</strong> all product prices by"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:491
+msgid "Stopped at the sale price: the regular price cannot be lower"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:318
-msgid "<strong>Add</strong> to all product prices"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:492
+msgid "Stopped at the regular price: the sale price cannot be higher"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:323
-msgid "<strong>Subtract</strong> to all product prices"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:494
+msgid "Not changed: the saved price is not a number. Fix it on the product page"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:328
-msgid "Price <strong>type</strong> to modify"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:495
+msgid "Not changed: no regular price"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:331
-msgid "Both"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:496
+msgid "Not changed: the sale price would not be lower than the regular price"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:333
-msgid "Sale prices only"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:497
+msgid "Not changed: somebody edited the price after the review"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:335
-msgid "Regular prices only"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:498
+msgid "Not changed: the product was deleted after the review"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:341
-msgid "Products"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:499
+msgid "Already have this price, or have no price to change"
 msgstr ""
 
-#. translators: %s: link to the Pro version.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:344
+#: includes/class-alg-wc-bulk-price-converter-tool.php:547
+msgid "No prices would change."
+msgstr ""
+
+#. translators: %s: number of products, e.g. "3 products with 12 variations".
+#: includes/class-alg-wc-bulk-price-converter-tool.php:552
 #, php-format
-msgid "Except for Category, you will need %s plugin to change values in this section."
+msgid "Ready to change %s. Nothing is changed yet."
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:348
-msgid "Products <strong>category</strong>"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:354
-msgid "Products <strong>tag</strong>"
-msgstr ""
-
-#. translators: %s: attribute label.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:367
+#. translators: %s: number of products, e.g. "3 products with 12 variations".
+#: includes/class-alg-wc-bulk-price-converter-tool.php:561
 #, php-format
-msgid "Products in %s attribute"
+msgid "Change prices of %s"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:379
-msgid "Final Price Correction"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:565
+msgid "You can undo this afterwards."
 msgstr ""
 
-#. translators: %s: link to the Pro version.
-#: includes/class-alg-wc-bulk-price-converter-tool.php:382
+#. translators: %s: number of prices.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:572
 #, php-format
-msgid "You will need %s plugin to change values in this section."
+msgid "Done. %s price changed."
+msgid_plural "Done. %s prices changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:576
+#: includes/class-alg-wc-bulk-price-converter-tool.php:588
+msgid "Make another change"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:386
-msgid "Rounding function"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:577
+msgid "Undo this change"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:389
-#: includes/class-alg-wc-bulk-price-converter-tool.php:567
-msgid "None"
-msgstr ""
+#. translators: %s: number of prices.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:585
+#, php-format
+msgid "Undo done. %s price is back to what it was before the change."
+msgid_plural "Undo done. %s prices are back to what they were before the change."
+msgstr[0] ""
+msgstr[1] ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:391
-msgid "Round"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:393
-msgid "Floor"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:395
-msgid "Ceil"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:399
-msgid "Rounding <strong>coefficient</strong>"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:400
-msgid "Ignored if \"Rounding function\" is set to \"None\"."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:405
-msgid "<strong>\"Pretty prices\"</strong> threshold"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:406
-msgid "Ignored if set to zero."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:416
-msgid "Preview prices"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:419
-msgid "Change prices"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:420
-msgid "You can undo this change from this page until you change prices again."
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:421
-msgid "Are you sure?"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:422
-#: includes/settings/class-wc-settings-bulk-price-converter.php:70
-msgid "Reset"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:428
-msgid "Results"
-msgstr ""
-
-#: includes/class-alg-wc-bulk-price-converter-tool.php:432
+#: includes/class-alg-wc-bulk-price-converter-tool.php:632
 msgid "Product"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:433
+#: includes/class-alg-wc-bulk-price-converter-tool.php:633
+msgid "Regular price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:634
+msgid "Sale price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:635
+msgid "Customer pays"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:636
+msgid "Notes"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:641
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1049
+msgid "All"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:641
+msgid "Only with notes"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:664
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: page number. 2: number of pages.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:666
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:667
+msgid "Next"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:708
+msgid "none"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:713
+msgid "Old price:"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:714
+msgid "New price:"
+msgstr ""
+
+#. translators: 1: date. 2: time.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:728
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:738
+msgid "Price change"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:752
+msgid "Stopped halfway"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:753
+msgid "Undo stopped halfway"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:754
+msgid "Undone"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:763
+msgid "Planned change"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:768
+#: includes/class-alg-wc-bulk-price-converter-tool.php:813
+msgid "Continue"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:771
+msgid "Undo"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:773
+msgid "See prices"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:788
+msgid "This page needs JavaScript. Please turn it on in your browser."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:794
+msgid "Your last price change. Undo puts all its old prices back."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:796
+msgid "No price changes yet."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:804
+msgid "Last change"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:811
+msgid "Progress"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:812
+msgid "Stop"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:858
+msgid "Search for a product"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:922
+msgid "Raise by"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:923
+msgid "Lower by"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:926
+msgid "Raise or lower by %"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:926
+msgid "For example 10% more"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:927
+msgid "Raise or lower by an amount"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:927
+msgid "For example 5 less"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:928
+msgid "Set one price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:928
+msgid "The same price for all"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:929
+msgid "Put on sale"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:929
+msgid "Sale price from the regular price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:930
+msgid "Remove sales"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:930
+msgid "Back to the regular price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:931
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:931
+msgid "Multiply, divide and combine"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:937
+#: includes/class-alg-wc-bulk-price-converter-tool.php:939
+msgid "What to change"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:945
+#: includes/class-alg-wc-bulk-price-converter-tool.php:949
+msgid "How much"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:946
+#: includes/class-alg-wc-bulk-price-converter-tool.php:950
+msgid "Raise or lower"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:953
+msgid "New price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:956
+msgid "Off the regular price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:957
+msgid "Regular prices stay. Existing sale prices are replaced."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:958
+msgid "Percent or amount"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:959
+msgid "Percent (%)"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:961
+#, php-format
+msgid "Amount (%s)"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:963
+msgid "Sale starts"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:963
+msgid "Empty: right away."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:964
+msgid "Last day of the sale"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:964
+msgid "Empty: no end."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:966
+msgid "Sale prices and sale dates are removed. Customers pay the regular price again."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:968
+msgid "You can fill in more than one field. They are applied from top to bottom. Leave a field empty if you do not need it."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:970
+msgid "Start from this price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:970
+msgid "Instead of the current price of each product."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:971
+msgid "Change by percent"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:971
+msgid "With a minus the price goes down: -10"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:972
+msgid "Multiply by"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:973
+msgid "Divide by"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:974
+msgid "Add"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:975
+msgid "Subtract"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:979
+msgid "Which prices"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:980
+msgid "Regular and sale prices"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:981
+msgid "Regular prices only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:982
+msgid "Sale prices only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:987
+msgid "Rounding and lowest price"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:989
+msgid "Round prices"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:990
+msgid "Do not round"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:991
+msgid "To the nearest"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:992
+msgid "Always down"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:993
+msgid "Always up"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:995
+msgid "Round to steps of"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:995
+msgid "For example 0.05, 1, 10 or 1000. Used only if prices are rounded."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:996
+msgid "End prices in"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:997
+msgid "No change"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1001
+msgid "The nearest price with this ending, for example 19.99."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1004
+msgid "\"Pretty prices\" limit"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1004
+msgid "Prices below this limit end in .99 (48.99), prices from this limit end in 9 (119). Empty: not used."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1007
+msgid "Never go below"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1008
+msgid "Empty: no limit. The cost is the one saved in WooCommerce."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1009
+msgid "Kind of limit"
+msgstr ""
+
+#. translators: %s: currency symbol.
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1011
+#, php-format
+msgid "This price (%s)"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1012
+msgid "Product cost plus (%)"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1019
+msgid "Which products"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1021
+msgid "Products without a category"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1022
 msgid "Categories"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:434
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1022
+msgid "All products"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1022
+msgid "Subcategories are included. A product in two categories is changed once."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1026
+msgid "More filters"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1028
+msgid "Leave out categories"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1029
+msgid "Only these products"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1029
+msgid "Products or single variations."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1030
+msgid "Leave out products"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1031
+msgid "Lowest price now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1032
+msgid "Highest price now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1033
+msgid "Sale"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1034
+msgid "On sale or not"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1035
+msgid "On sale now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1036
+msgid "Not on sale now"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1038
+msgid "Stock"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1038
+msgid "In stock or not"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1039
+msgid "Status"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1040
+msgid "All, also drafts and private products"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1041
+msgid "Published only"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1043
 msgid "Tags"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:435
-msgid "Price Type"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1043
+msgid "Products without a tag"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:436
-msgid "Original Price"
+#. translators: %s: attribute name, e.g. "Color".
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1047
+#, php-format
+msgid "Products without %s"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:437
-msgid "Modified Price"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1049
+msgid "Tax class"
 msgstr ""
 
-#: includes/class-alg-wc-bulk-price-converter-tool.php:554
-msgid "Any"
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1049
+msgid "Standard"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1055
+msgid "Review and apply"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1056
+msgid "See the old and new prices first. Nothing changes until you confirm."
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1058
+msgid "Review"
+msgstr ""
+
+#: includes/class-alg-wc-bulk-price-converter-tool.php:1059
+msgid "Clear the form"
 msgstr ""
 
 #: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:25
 msgid "General"
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:38
-msgid "Bulk Price Editor Options"
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:40
+msgid "Most shops never need to change these."
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:43
-msgid "Tool"
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:45
+msgid "Changes to keep"
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:48
-msgid "Bulk Price Editor tool"
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:46
+msgid "How many price changes stay in the history. Each of them can be undone."
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:51
-msgid "Number of decimals"
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:53
+msgid "Decimals in the number fields"
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:52
-msgid "Number of decimals (i.e. step) in tool's \"number\" type fields."
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:54
+msgid "For example 6 lets you type 1.123456. New prices are always rounded to the decimals of your shop."
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:59
-msgid "Block size"
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:61
+msgid "Products per step"
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:60
-msgid "Number of products processed in a single products query."
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:62
+msgid "Prices are reviewed in small steps of 100 products or fewer. Enter a smaller number, for example 20, if your server stops during a review."
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:67
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:69
 msgid "Time limit"
 msgstr ""
 
-#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:68
-msgid "The maximum execution time for a a single products query, in seconds. If set to zero, no time limit is imposed. If set to -1, default server time limit is used."
+#: includes/settings/class-alg-wc-bulk-price-converter-settings-general.php:70
+msgid "Seconds each step may take. -1 uses the limit of your server, 0 means no limit."
 msgstr ""
 
-#: includes/settings/class-wc-settings-bulk-price-converter.php:64
-msgid "Reset Settings"
+#: includes/settings/class-wc-settings-bulk-price-converter.php:112
+msgid "Reset settings"
 msgstr ""
 
-#: includes/settings/class-wc-settings-bulk-price-converter.php:69
-msgid "Reset section settings"
+#: includes/settings/class-wc-settings-bulk-price-converter.php:117
+msgid "Reset"
 msgstr ""
 
-#: includes/settings/class-wc-settings-bulk-price-converter.php:110
+#: includes/settings/class-wc-settings-bulk-price-converter.php:118
+msgid "Put the settings on this page back to their defaults when I save"
+msgstr ""
+
+#: includes/settings/class-wc-settings-bulk-price-converter.php:158
 msgid "Your settings have been reset."
 msgstr ""
