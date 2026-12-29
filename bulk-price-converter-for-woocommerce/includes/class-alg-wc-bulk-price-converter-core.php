@@ -359,7 +359,7 @@ class Alg_WC_Bulk_Price_Converter_Core {
 	 *
 	 * Works out the new prices of one product or variation.
 	 *
-	 * @version 3.0.0
+	 * @version 3.0.1
 	 * @since   3.0.0
 	 *
 	 * @param   int   $id   Product or variation.
@@ -434,7 +434,7 @@ class Alg_WC_Bulk_Price_Converter_Core {
 						}
 						$touched = array( 1 );
 						$new[1]  = $this->calculate_price( $sale, $atts, '', $regular, $flags );
-						if ( $price === $sale || ( '' === $sale && $this->is_sale_time( $old[3], $old[4] ) ) ) {
+						if ( ( $price === $sale && ( $sale !== $regular || $this->is_sale_time( $old[3], $old[4] ) ) ) || ( '' === $sale && $this->is_sale_time( $old[3], $old[4] ) ) ) {
 							$touched = array( 2, 1 );
 							$new[2]  = $new[1];
 						}
@@ -443,9 +443,12 @@ class Alg_WC_Bulk_Price_Converter_Core {
 					case 'regular_prices':
 						$touched = array( 0 );
 						$new[0]  = $this->calculate_price( $regular, $atts, $sale, '', $flags );
-						if ( $price === $regular && ( $price !== $sale || $atts['multiply_prices_by'] <= 1 ) ) {
+						if ( $price === $regular ) {
 							$touched = array( 2, 0 );
 							$new[2]  = $new[0];
+							if ( '' !== $sale && $price === $sale && (float) $sale < (float) $new[0] && $this->is_sale_time( $old[3], $old[4] ) ) {
+								$new[2] = $sale; // All prices were the same: now the sale price is lower, customers pay that one.
+							}
 						}
 						break;
 

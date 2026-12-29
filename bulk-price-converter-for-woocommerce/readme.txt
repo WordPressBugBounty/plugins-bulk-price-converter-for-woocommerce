@@ -4,7 +4,7 @@ Tags: woocommerce, bulk, price, bulk edit, bulk pricing
 Requires at least: 5.3
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -26,7 +26,7 @@ The efficiency and convenience of using our plugin will make you wish you had kn
 #### Useful Links ####
 * **[Plugin Main Page](https://wpfactory.com/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Plugin Main Page")**
 * **[Plugin Support Forum](https://wpfactory.com/support/item/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Plugin Support Forum")**
-* **[Documentation & How to](https://wpfactory.com/docs/bulk-price-editor-for-woocommerce/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Documentation & How to")**
+* **[Documentation & How to](https://wpfactory.com/docs/bulk-price-editor/?utm_source=wporg&utm_medium=organic&utm_campaign=readme "Documentation & How to")**
 
 ## 🤝 Recommended By##
 * [Common Ninja: Price Update: Bulk Pricing Editor for WooCommerce](https://www.commoninja.com/discover/wordpress/plugin/bulk-price-converter-for-woocommerce "Common Ninja: Price Update: Bulk Pricing Editor for WooCommerce")
@@ -143,6 +143,12 @@ Then activate the plugin through the "Plugins" menu in WordPress.
 Finally, change your prices at "WooCommerce > Bulk Price Editor". The settings are at "WPFactory > Bulk Price Editor".
 
 == Changelog ==
+
+= 3.0.1 - 29/12/2026 =
+* Fix - "Regular prices only" - Products with the same regular and sale price now keep the sale price as the price customers pay when the regular price goes up. Before, the shop showed a sale but charged the regular price.
+* Fix - "Sale prices only" - Products with the same regular and sale price no longer get the new sale price when the sale is over or has not started.
+* Dev - Documentation links updated.
+* Dev - WPFactory Cross-Selling - Library updated (to v1.2.4).
 
 = 3.0.0 - 28/12/2026 =
 * Fix - Shop - Sorting and filtering by price now use the new prices right after a change.

@@ -174,7 +174,7 @@ class Alg_WC_Bulk_Price_Converter_Header {
 					?></span>
 				</div>
 				<div class="alg-wc-bpc-header__links">
-					<a href="https://wpfactory.com/docs/bulk-price-editor-for-woocommerce/" target="_blank"><?php esc_html_e( 'Documentation', 'bulk-price-converter-for-woocommerce' ); ?></a>
+					<a href="https://wpfactory.com/docs/bulk-price-editor/" target="_blank"><?php esc_html_e( 'Documentation', 'bulk-price-converter-for-woocommerce' ); ?></a>
 					<a href="https://wpfactory.com/contact-us/" target="_blank"><?php esc_html_e( 'Support', 'bulk-price-converter-for-woocommerce' ); ?></a>
 				</div>
 			</div>
